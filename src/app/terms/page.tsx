@@ -139,23 +139,30 @@ export default function page() {
           </div>
 
           <div className="flex flex-col gap-6">
-            <Heading>Governing Law
-
-</Heading>
+            <Heading>Governing Law</Heading>
 
             <Paragraph>
-            These Terms shall be governed by and construed in accordance with the laws of the United Kingdom, without regard to its conflict of law principles. Any disputes arising out of or related to these Terms or the Site shall be resolved in the courts of the United Kingdom.
-
-
+              These Terms shall be governed by and construed in accordance with
+              the laws of the United Kingdom, without regard to its conflict of
+              law principles. Any disputes arising out of or related to these
+              Terms or the Site shall be resolved in the courts of the United
+              Kingdom.
             </Paragraph>
           </div>
 
+           <div className="flex flex-col gap-6">
+            <Heading>Promotions</Heading>
 
+            <Paragraph>
+              Call 0121 753 5553 for terms and conditions for latest promotional offers
+            </Paragraph>
+          </div>
 
           <div className="flex flex-col gap-6">
             <Heading>Contact Us</Heading>
             <Lead className="max-w-xl">
-              If you have any questions or concerns about these Terms, please contact us at:
+              If you have any questions or concerns about these Terms, please
+              contact us at:
             </Lead>
             <Paragraph>
               ADH Automotive

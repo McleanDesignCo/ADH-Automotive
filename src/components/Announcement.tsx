@@ -13,15 +13,15 @@ export default function Announcement() {
               aria-hidden="true"
               className="h-5 w-5 text-green-400"
             />
-            <span className="font-bold uppercase text-green-800"> Offer: </span>
+            <span className="font-bold uppercase text-green-800"> Use Code: OIL120 </span>
           </div>
           <div className="ml-3">
-            <Marquee>
+       
               <p className="font-medium text-green-800">
-              <strong>£5 Off MOT test fee</strong> when carried out in conjunction with servicing. Offer on through <span className='underline underline-offset-2'>December</span>.
+              New year offer throughout January 2027 <strong>Oil Service £120 </strong><span className='underline underline-offset-2'>T&C's apply.</span>.
 
               </p>
-            </Marquee>
+ 
           </div>
         </div>
       </Container>
