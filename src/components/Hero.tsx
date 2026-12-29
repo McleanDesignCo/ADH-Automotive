@@ -31,7 +31,7 @@ export function Hero() {
               <p className="mx-auto max-w-2xl text-lg leading-8 text-white/90">
                 ADH Automotive is an independently run vehicle service and
                 repair centre established over 20 years ago with a simple but
-                effective policy of offering the customer proffesional top level
+                effective policy of offering the customer professional top level
                 service at a competative rate
               </p>
               <div className="mt-6 space-x-4">
