@@ -32,7 +32,7 @@ export function Hero() {
                 ADH Automotive is an independently run vehicle service and
                 repair centre established over 20 years ago with a simple but
                 effective policy of offering the customer professional top level
-                service at a competative rate
+                service at a competitive rate
               </p>
               <div className="mt-6 space-x-4">
                 <Button href="tel:01217535553" variant="solid">
